@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: none;
+  background-color: #09090b;
+}
+
+@media (orientation: portrait) and (max-width: 767px) {
+  .landscape-hint-badge {
+    display: flex;
+  }
+}
+
+@media (orientation: landscape), (min-width: 768px) {
+  .landscape-hint-badge {
+    display: none;
+  }
+}

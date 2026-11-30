@@ -1,0 +1,6 @@
+{
+  "name": "BloxCaos 3D: Guerra 3000",
+  "description": "Sandbox 3D caótico estilo Roblox 100% offline con expansión IA online: zombies infinitos, casa de supervivencia, Guerra 3000, tienda de armas infinita, teléfono con apps, Po, mascota de racha y multijugador local.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
